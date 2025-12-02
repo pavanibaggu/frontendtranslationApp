@@ -1,0 +1,88 @@
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  width: 450px;
+  padding: 25px;
+  border-radius: 16px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.lang-box label {
+  font-size: 14px;
+}
+
+.lang-box select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  padding: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  background: #4e54c8;
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+.translate-btn {
+  background: #ff9800;
+}
+
+.output {
+  background: black;
+  padding: 12px;
+  border-radius: 10px;
+  min-height: 60px;
+}
+
+.play-btn {
+  width: 100%;
+  margin-top: 12px;
+  background: #00e676;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
