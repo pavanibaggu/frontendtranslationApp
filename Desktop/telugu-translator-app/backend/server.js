@@ -7,13 +7,13 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// MongoDB Connection
+// MongoDB Connections
 mongoose
   .connect("mongodb://127.0.0.1:27017/translator")
   .then(() => console.log("✅ MongoDB Connected"))
   .catch((err) => console.log("❌ MongoDB Error:", err));
 
-// History Schema
+// History Schemas
 const History = mongoose.model("History", {
   inputText: String,
   translatedText: String,
